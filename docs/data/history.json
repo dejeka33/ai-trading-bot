@@ -11853,8 +11853,189 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "portfolio_value": 10871.63,
+      "cash": 15.16,
+      "buying_power": 15.16,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20757.56,
+          "current_price": 21263.3428,
+          "market_value": 425.26685599999996,
+          "unrealized_pl": 11.28,
+          "unrealized_plpc": 2.7170823545734657,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.1318,
+          "avg_entry_price": 3260.60000009894,
+          "current_price": 3332.8925,
+          "market_value": 439.2752315,
+          "unrealized_pl": 11.85,
+          "unrealized_plpc": 2.7574358386892173,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.0967,
+          "avg_entry_price": 11203.0,
+          "current_price": 11040.556499999999,
+          "market_value": 1067.6218135499998,
+          "unrealized_pl": 57.0,
+          "unrealized_plpc": 5.261554165253971,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 996.0485453526999,
+          "current_price": 1042.77524,
+          "market_value": 229.41055279999998,
+          "unrealized_pl": 17.38,
+          "unrealized_plpc": 7.9313403316126685,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3757.9841110613197,
+          "current_price": 3649.7133399999993,
+          "market_value": 656.9484011999998,
+          "unrealized_pl": 19.52,
+          "unrealized_plpc": 2.8857079018840732,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2443.5720000131796,
+          "current_price": 2845.562,
+          "market_value": 483.74554,
+          "unrealized_pl": 81.41,
+          "unrealized_plpc": 19.59763628567497,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8559.091999999999,
+          "current_price": 9152.850999999999,
+          "market_value": 869.5208449999999,
+          "unrealized_pl": 92.57,
+          "unrealized_plpc": 11.384631134138749,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 20698.29945937468,
+          "current_price": 24353.52952,
+          "market_value": 901.08059224,
+          "unrealized_pl": 178.72,
+          "unrealized_plpc": 23.336556125061485,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 1975.5911033787397,
+          "current_price": 2157.47374,
+          "market_value": 625.6673845999999,
+          "unrealized_pl": 90.1,
+          "unrealized_plpc": 15.726414977322948,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.079,
+          "avg_entry_price": 8466.064557055619,
+          "current_price": 9571.39508,
+          "market_value": 756.14021132,
+          "unrealized_pl": 126.48,
+          "unrealized_plpc": 18.910943183082203,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6092.123184933,
+          "current_price": 6160.30564,
+          "market_value": 526.090101656,
+          "unrealized_pl": 40.8,
+          "unrealized_plpc": 7.842122392105491,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0375,
+          "avg_entry_price": 6411.103466591981,
+          "current_price": 6331.03936,
+          "market_value": 237.413976,
+          "unrealized_pl": 2.34,
+          "unrealized_plpc": 0.9733113858661626,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7202.013474740439,
+          "current_price": 7989.307419999999,
+          "market_value": 1505.98444867,
+          "unrealized_pl": 243.73,
+          "unrealized_plpc": 17.95327587229633,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JPM",
+          "qty": 0.06,
+          "avg_entry_price": 8043.754,
+          "current_price": 7295.3936,
+          "market_value": 437.723616,
+          "unrealized_pl": -11.06,
+          "unrealized_plpc": -2.2916331520498185,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2414.00295641458,
+          "current_price": 2902.6973000000003,
+          "market_value": 667.6203790000001,
+          "unrealized_pl": 148.63,
+          "unrealized_plpc": 26.76953603504066,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5748.907894772219,
+          "current_price": 5753.412679999999,
+          "market_value": 1093.1484091999998,
+          "unrealized_pl": 77.25,
+          "unrealized_plpc": 7.072281463026124,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes 30. 11. 2026 (pondělí) trhy pokračují po volatilním listopadu – poslední kompletní svíčky jsou z pátku 28.11. (zkrácená seance po Díkůvzdání), data ukazují na pátek 27.11. Trh se po výprodeji 20.11. stabilizoval a od té doby se vzpamatovává. Cash je 15,16 CZK – prakticky nulová kupní síla. Portfolio je plně investováno (hodnota ~10 879 CZK). Bez dostupné hotovosti nelze otevírat nové pozice, přičemž žádná pozice nedosáhla stop-loss limitu 8 %. JPM je jediná pozice ve ztrátě (-2,1 %), ostatní jsou v zisku. Makro: Fed sazba 3,88 %, 10Y výnos 4,85 %, výnosová křivka mírně kladná (0,25 %), žádné výrazné riziko inverze. Dnes obchodovat nelze – není dostupná hotovost k nákupu a žádná pozice nesplňuje kritéria pro prodej (stop-loss 8 %, žádná extrémní přeprodan/překoupení).",
+      "trades": [],
+      "trade_count": 0,
+      "blocked_reasons": [],
+      "spy_price": 22991.77512,
+      "realized_pl_cum": -68.6783931753102,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-11-27T15:05:24.140578+00:00",
-  "last_dividend_check": "2026-11-27T15:05:12.360640+00:00"
+  "last_cash_flow_check": "2026-11-30T15:05:23.164742+00:00",
+  "last_dividend_check": "2026-11-30T15:05:11.605527+00:00"
 }
