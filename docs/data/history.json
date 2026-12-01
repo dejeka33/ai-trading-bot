@@ -12034,8 +12034,189 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "portfolio_value": 10858.94,
+      "cash": 15.16,
+      "buying_power": 15.16,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20757.56,
+          "current_price": 21447.82196,
+          "market_value": 428.95643920000003,
+          "unrealized_pl": 13.92,
+          "unrealized_plpc": 3.352995246069384,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.1318,
+          "avg_entry_price": 3249.83125958268,
+          "current_price": 3525.5528400000003,
+          "market_value": 464.66786431200006,
+          "unrealized_pl": 38.8,
+          "unrealized_plpc": 9.058483624508167,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.0967,
+          "avg_entry_price": 11166.0,
+          "current_price": 10749.5082,
+          "market_value": 1039.47744294,
+          "unrealized_pl": 32.32,
+          "unrealized_plpc": 2.993279383917903,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 992.7589089894,
+          "current_price": 1040.4478800000002,
+          "market_value": 228.89853360000004,
+          "unrealized_pl": 17.63,
+          "unrealized_plpc": 8.072087080834173,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3745.57266661704,
+          "current_price": 3634.75632,
+          "market_value": 654.2561376,
+          "unrealized_pl": 19.01,
+          "unrealized_plpc": 2.8196252085131195,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2435.50164707196,
+          "current_price": 2874.79836,
+          "market_value": 488.7157212,
+          "unrealized_pl": 88.01,
+          "unrealized_plpc": 21.256642670529256,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8530.824,
+          "current_price": 9336.33924,
+          "market_value": 886.9522278,
+          "unrealized_pl": 112.97,
+          "unrealized_plpc": 13.939543175862518,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 20629.93945937496,
+          "current_price": 24038.164800000002,
+          "market_value": 889.4120976,
+          "unrealized_pl": 170.02,
+          "unrealized_plpc": 22.274108676780177,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 1969.06634475828,
+          "current_price": 2122.43328,
+          "market_value": 615.5056512,
+          "unrealized_pl": 81.99,
+          "unrealized_plpc": 14.358284000112823,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.079,
+          "avg_entry_price": 8438.10379756164,
+          "current_price": 9550.05648,
+          "market_value": 754.45446192,
+          "unrealized_pl": 127.32,
+          "unrealized_plpc": 19.099617737411222,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6072.002810226,
+          "current_price": 6045.04908,
+          "market_value": 516.247191432,
+          "unrealized_pl": 32.67,
+          "unrealized_plpc": 6.300272005213257,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0375,
+          "avg_entry_price": 6389.929599925561,
+          "current_price": 6666.32532,
+          "market_value": 249.98719949999997,
+          "unrealized_pl": 15.76,
+          "unrealized_plpc": 6.57701560079101,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7178.22748004568,
+          "current_price": 7825.8027600000005,
+          "market_value": 1475.1638202600002,
+          "unrealized_pl": 217.82,
+          "unrealized_plpc": 16.09789839888016,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JPM",
+          "qty": 0.06,
+          "avg_entry_price": 8017.188,
+          "current_price": 7247.850600000001,
+          "market_value": 434.871036,
+          "unrealized_pl": -12.47,
+          "unrealized_plpc": -2.592347009117578,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2406.03026076276,
+          "current_price": 2855.1462,
+          "market_value": 656.683626,
+          "unrealized_pl": 139.88,
+          "unrealized_plpc": 25.277068329584303,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5729.921052666839,
+          "current_price": 5744.460360000001,
+          "market_value": 1091.4474684000002,
+          "unrealized_pl": 79.19,
+          "unrealized_plpc": 7.273913023465252,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes je 1. 12. 2026. Poslední kompletní data jsou za 30. 11. Trh vykazuje smíšené signály – CSPX se odrazil k ~23 146, tech akcie jako GOOGL (+~7 % za poslední den) a TSLA silně rostou. NVDA zůstává volatilní, ale na ~3 407. Cash je minimální (15,16 CZK), takže nové pozice otevřít nelze. Portfolio je celkově v zisku, JPM jako jediná pozice v lehké ztrátě. Makro: 10Y výnos na 4,94 %, spread 10Y-2Y velmi mělký (+0,19 %), Fed sazba 3,88 % – prostředí vyšších sazeb mírně tlumí rizikové apetity, ale pozitivní trend u řady akcií přetrvává. Bez volného cash nelze dnes obchodovat.",
+      "trades": [],
+      "trade_count": 0,
+      "blocked_reasons": [],
+      "spy_price": 23145.848840000002,
+      "realized_pl_cum": -68.6783931753102,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-11-30T15:05:23.164742+00:00",
-  "last_dividend_check": "2026-11-30T15:05:11.605527+00:00"
+  "last_cash_flow_check": "2026-12-01T15:05:46.168729+00:00",
+  "last_dividend_check": "2026-12-01T15:05:36.706277+00:00"
 }
