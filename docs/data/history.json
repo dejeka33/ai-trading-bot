@@ -12215,8 +12215,209 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "portfolio_value": 10876.63,
+      "cash": 235.84,
+      "buying_power": 235.84,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20722.06,
+          "current_price": 21538.97614,
+          "market_value": 430.7795228,
+          "unrealized_pl": 15.61,
+          "unrealized_plpc": 3.7665174215304846,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.1318,
+          "avg_entry_price": 3262.3462823448203,
+          "current_price": 3381.53112,
+          "market_value": 445.685801616,
+          "unrealized_pl": 17.86,
+          "unrealized_plpc": 4.153708228709513,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.0967,
+          "avg_entry_price": 11209.0,
+          "current_price": 10606.17998,
+          "market_value": 1025.617604066,
+          "unrealized_pl": 14.05,
+          "unrealized_plpc": 1.2962327233166804,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 996.5819998980999,
+          "current_price": 1057.68124,
+          "market_value": 232.6898728,
+          "unrealized_pl": 20.44,
+          "unrealized_plpc": 9.322774334534522,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3759.99677772796,
+          "current_price": 3684.62248,
+          "market_value": 663.2320464,
+          "unrealized_pl": 25.2,
+          "unrealized_plpc": 3.723407446231837,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2444.88070589554,
+          "current_price": 2921.51376,
+          "market_value": 496.6573392,
+          "unrealized_pl": 93.87,
+          "unrealized_plpc": 22.585006673606905,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8563.676,
+          "current_price": 9437.081279999999,
+          "market_value": 896.5227215999998,
+          "unrealized_pl": 118.77,
+          "unrealized_plpc": 14.598993776922311,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 20709.38486478004,
+          "current_price": 24301.112,
+          "market_value": 899.1411439999999,
+          "unrealized_pl": 175.97,
+          "unrealized_plpc": 22.965172442346514,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 1976.6491723442198,
+          "current_price": 2125.89894,
+          "market_value": 616.5106926,
+          "unrealized_pl": 80.38,
+          "unrealized_plpc": 14.02233728023618,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.079,
+          "avg_entry_price": 8470.59873427086,
+          "current_price": 9668.21086,
+          "market_value": 763.7886579399999,
+          "unrealized_pl": 133.44,
+          "unrealized_plpc": 19.940903554039384,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6095.385948399,
+          "current_price": 6021.250619999999,
+          "market_value": 514.2148029479999,
+          "unrealized_pl": 28.45,
+          "unrealized_plpc": 5.465415580281819,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0375,
+          "avg_entry_price": 6414.537066591941,
+          "current_price": 6587.5293,
+          "market_value": 247.03234874999998,
+          "unrealized_pl": 11.74,
+          "unrealized_plpc": 4.880580834074123,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7205.87066306932,
+          "current_price": 7866.92456,
+          "market_value": 1482.91527956,
+          "unrealized_pl": 219.3,
+          "unrealized_plpc": 16.14510278996107,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JPM",
+          "qty": 0.03,
+          "avg_entry_price": 8048.062,
+          "current_price": 7375.0736400000005,
+          "market_value": 221.2522092,
+          "unrealized_pl": -3.35,
+          "unrealized_plpc": -1.3874975946590207,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2415.29582597974,
+          "current_price": 2875.3326799999995,
+          "market_value": 661.3265164,
+          "unrealized_pl": 141.73,
+          "unrealized_plpc": 25.513122851292362,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5751.986842140659,
+          "current_price": 5896.38236,
+          "market_value": 1120.3126484,
+          "unrealized_pl": 103.41,
+          "unrealized_plpc": 9.462176684885875,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes 2. prosince 2026, trh otevřel s pozitivním naladěním – technologický sektor (GOOGL, TSLA, AMZN, DIS) pokračuje v silném rallye z minulých dní. GOOGL včera +6,3 % (na 6724), TSLA včera +2,6 % (na 9515), AMZN +1,5 %. CSPX a EQQQ jsou v jasném uptrendu posledních 5 dní. Makro: 10Y výnos 4,93 %, Fed sazba 3,89 %, výnosová křivka mírně kladná (0,19 %) – prostředí zvýšených sazeb, ale ne invertované křivky. Cash je velmi nízký (15 CZK), portfolio v zisku. Příležitost je dolévat do titulů s nejsilnějším momentum bez porušení mantinelů – ale cash je prakticky nulový, takže lze obchodovat pouze tehdy, pokud se prodá část pozice pro uvolnění hotovosti. Zvažuji částečný prodej slabšího JPM (jediná pozice v mírné ztrátě na entry, nyní pod entry cenou) a reinvestici do silnějšího GOOGL.",
+      "trades": [
+        {
+          "symbol": "JPM",
+          "side": "sell",
+          "qty": 0.03,
+          "status": "submitted",
+          "order_id": "58900931705",
+          "reasoning": "JPM je jediná pozice s nerealizovanou ztrátou (-1,2 %) a cena 7265 CZK je pod entry 8048 CZK. Trend za posledních 10 dní je laterální až mírně klesající. Prodej 0,03 ks uvolní ~221 CZK hotovosti pro reinvestici do titulu s lepším momentum, aniž pozici zcela uzavíráme.",
+          "realized_pl": -19.765950600000004,
+          "realized_pl_pct": -8.186629526462397,
+          "sell_price": 7389.19698
+        },
+        {
+          "symbol": "GOOGL",
+          "side": "buy",
+          "qty": 0.002243057233982631,
+          "status": "failed",
+          "error": "Trading 212 API chyba 400 na POST /equity/orders/market: {\"type\":\"/api-errors/quantity-precision-mismatch\",\"title\":\"Error while placing the order\",\"status\":400,\"detail\":\"invalid quantity precision 4\",\"traceId\":\"32f85610dfe9e7e7c801cd8ee0dc9071\"}",
+          "reasoning": "GOOGL za poslední 2 dny silně vzrostl (+7,5 % od 30. listopadu), momentum je výrazné, cena 6724 CZK je nad 10denním průměrem. AI a cloud segment zůstávají silnými motory. Nákup 0,032 ks za ~215 CZK je pod limitem 5 % portfolia (~544 CZK) a navyšuje expozici v titulu s nejsilnějším krátkodobým trendem v portfoliu."
+        }
+      ],
+      "trade_count": 2,
+      "blocked_reasons": [],
+      "spy_price": 23342.962799999998,
+      "realized_pl_cum": -88.44434377531022,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-12-01T15:05:46.168729+00:00",
-  "last_dividend_check": "2026-12-01T15:05:36.706277+00:00"
+  "last_cash_flow_check": "2026-12-02T15:05:43.103847+00:00",
+  "last_dividend_check": "2026-12-02T15:05:20.827003+00:00"
 }
