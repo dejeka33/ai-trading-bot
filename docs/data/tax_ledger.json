@@ -251,6 +251,12 @@
         "qty": 0.015,
         "price": 8884.90552,
         "estimated": false
+      },
+      {
+        "date": "2026-12-03",
+        "qty": 0.01,
+        "price": 9733.28103,
+        "estimated": false
       }
     ],
     "BA": [
