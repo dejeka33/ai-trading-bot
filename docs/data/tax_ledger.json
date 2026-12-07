@@ -32,6 +32,12 @@
         "qty": 0.0067,
         "price": 10465.173319999998,
         "estimated": false
+      },
+      {
+        "date": "2026-12-07",
+        "qty": 0.0068,
+        "price": 10100.25,
+        "estimated": false
       }
     ],
     "TSLA": [
@@ -93,26 +99,7 @@
         "estimated": false
       }
     ],
-    "NVDA": [
-      {
-        "date": "2026-11-20",
-        "qty": 0.08,
-        "price": 3244.11354,
-        "estimated": false
-      },
-      {
-        "date": "2026-11-24",
-        "qty": 0.008,
-        "price": 3677.6441000000004,
-        "estimated": false
-      },
-      {
-        "date": "2026-11-26",
-        "qty": 0.0438,
-        "price": 3326.5533,
-        "estimated": false
-      }
-    ],
+    "NVDA": [],
     "JNJ": [
       {
         "date": "2026-09-10",
@@ -594,11 +581,50 @@
       "gain": -8.089703999999983,
       "time_test_met": false,
       "estimated_buy_date": false
+    },
+    {
+      "symbol": "NVDA",
+      "buy_date": "2026-11-20",
+      "sell_date": "2026-12-07",
+      "qty": 0.08,
+      "buy_price": 3244.11354,
+      "sell_price": 3115.59045,
+      "cost_basis": 259.5290832,
+      "proceeds": 249.24723600000002,
+      "gain": -10.281847199999987,
+      "time_test_met": false,
+      "estimated_buy_date": false
+    },
+    {
+      "symbol": "NVDA",
+      "buy_date": "2026-11-24",
+      "sell_date": "2026-12-07",
+      "qty": 0.008,
+      "buy_price": 3677.6441000000004,
+      "sell_price": 3115.59045,
+      "cost_basis": 29.421152800000005,
+      "proceeds": 24.9247236,
+      "gain": -4.496429200000005,
+      "time_test_met": false,
+      "estimated_buy_date": false
+    },
+    {
+      "symbol": "NVDA",
+      "buy_date": "2026-11-26",
+      "sell_date": "2026-12-07",
+      "qty": 0.0438,
+      "buy_price": 3326.5533,
+      "sell_price": 3115.59045,
+      "cost_basis": 145.70303454,
+      "proceeds": 136.46286171,
+      "gain": -9.240172830000006,
+      "time_test_met": false,
+      "estimated_buy_date": false
     }
   ],
   "annual": {
     "2026": {
-      "gross_sale_proceeds": 4960.635395679999,
+      "gross_sale_proceeds": 5371.270216989999,
       "dividends_total": 0.0
     }
   }
