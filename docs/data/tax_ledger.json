@@ -99,7 +99,14 @@
         "estimated": false
       }
     ],
-    "NVDA": [],
+    "NVDA": [
+      {
+        "date": "2026-12-08",
+        "qty": 0.0952,
+        "price": 2954.39025,
+        "estimated": false
+      }
+    ],
     "JNJ": [
       {
         "date": "2026-09-10",
