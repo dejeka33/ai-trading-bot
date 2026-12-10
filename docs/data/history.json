@@ -13371,8 +13371,198 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-10",
+      "portfolio_value": 10652.56,
+      "cash": 170.68,
+      "buying_power": 170.68,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20830.69,
+          "current_price": 21145.49747,
+          "market_value": 422.90994939999996,
+          "unrealized_pl": 9.63,
+          "unrealized_plpc": 2.3114932822676546,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.0952,
+          "avg_entry_price": 2957.97836130854,
+          "current_price": 2931.8818399999996,
+          "market_value": 279.11515116799995,
+          "unrealized_pl": -1.03,
+          "unrealized_plpc": -0.3657676429487544,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.1035,
+          "avg_entry_price": 11207.64927546688,
+          "current_price": 10303.29654,
+          "market_value": 1066.3911918899998,
+          "unrealized_pl": -7.15,
+          "unrealized_plpc": -0.6163837206708717,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 1002.2721817157,
+          "current_price": 1075.66966,
+          "market_value": 236.6473252,
+          "unrealized_pl": 26.12,
+          "unrealized_plpc": 11.845811436573461,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3781.46522217212,
+          "current_price": 3649.74648,
+          "market_value": 656.9543663999999,
+          "unrealized_pl": 23.71,
+          "unrealized_plpc": 3.483364634689391,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2458.8402353073798,
+          "current_price": 2974.9446999999996,
+          "market_value": 505.740599,
+          "unrealized_pl": 106.63,
+          "unrealized_plpc": 25.50939606042506,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8612.572,
+          "current_price": 8056.587639999999,
+          "market_value": 765.3758257999999,
+          "unrealized_pl": -6.74,
+          "unrealized_plpc": -0.8237651705094905,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 20827.629189103878,
+          "current_price": 24171.792059999996,
+          "market_value": 894.3563062199999,
+          "unrealized_pl": 177.69,
+          "unrealized_plpc": 23.05798892821109,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 1987.9352413093397,
+          "current_price": 2129.4697,
+          "market_value": 617.546213,
+          "unrealized_pl": 85.9,
+          "unrealized_plpc": 14.900228659190606,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.089,
+          "avg_entry_price": 8646.011011294218,
+          "current_price": 9754.526899999999,
+          "market_value": 868.1528940999999,
+          "unrealized_pl": 147.7,
+          "unrealized_plpc": 19.19440722004511,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6130.188758703,
+          "current_price": 5860.38178,
+          "market_value": 500.476604012,
+          "unrealized_pl": 18.36,
+          "unrealized_plpc": 3.5070419339520114,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0375,
+          "avg_entry_price": 6451.162133258181,
+          "current_price": 6301.83246,
+          "market_value": 236.31871724999996,
+          "unrealized_pl": 2.75,
+          "unrealized_plpc": 1.1367460903714117,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7247.014005244039,
+          "current_price": 7878.47424,
+          "market_value": 1485.09239424,
+          "unrealized_pl": 232.28,
+          "unrealized_plpc": 17.00361888383461,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JPM",
+          "qty": 0.03,
+          "avg_entry_price": 8094.014,
+          "current_price": 6996.0238,
+          "market_value": 209.88071399999998,
+          "unrealized_pl": -13.19,
+          "unrealized_plpc": -5.431997852569401,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2429.08643467478,
+          "current_price": 2792.77302,
+          "market_value": 642.3377946,
+          "unrealized_pl": 127.42,
+          "unrealized_plpc": 22.806928238194732,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5784.828947404019,
+          "current_price": 5767.94318,
+          "market_value": 1095.9092042,
+          "unrealized_pl": 86.99,
+          "unrealized_plpc": 7.914531430849266,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes 10. 12. 2026, brzy po otevření amerického trhu. Poslední kompletní svíčky jsou z 9. 12. Širší trh (CSPX) zůstává pod tlakem – od maxim konce listopadu klesl o cca 2 %, ale včera se odrazil z podpory (~22 856) zpět na ~23 019. Tech složka (EQQQ) rovněž pod tlakem, ale včera mírně vzrostla. 10Y výnos na 5,01 % a Fed funds na 3,89 % – výnosová křivka je téměř plochá (spread 0,14 %), prostředí zůstává restrictivní, ale bez inverze. Cash je omezený (170,68 CZK), max. jeden obchod do ~534 CZK (5 % z ~10 678). NVDA se začíná stabilizovat po prudkém výprodeji z ~3 400 na ~2 950 – včera uzavřela na ~2 995 s nárůstem oproti předchozím dnům. V (Visa) je v pěkném uptrendu, včera uzavřela na rekordním místě v datové sadě (~9 914). DIS stabilně roste od konce listopadu. Cash je velmi malý, takže lze provést max. jeden drobný nákup.",
+      "trades": [
+        {
+          "symbol": "NVDA",
+          "side": "buy",
+          "qty": 0.05671170919242847,
+          "status": "failed",
+          "error": "Trading 212 API chyba 400 na POST /equity/orders/market: {\"type\":\"/api-errors/insufficient-free-for-stocks-buy\",\"title\":\"Error while placing the order\",\"status\":400,\"detail\":\"Insufficient funds\",\"traceId\":\"6f6afa6bff9851399107c7131e617da7\"}",
+          "reasoning": "NVDA klesla z ~3 420 (2. 12.) na ~2 928 (8. 12.), což je pokles ~14 %, a včera se odrazila zpět na ~2 995 se zvýšeným objemem (241 M vs. 232 M předchozí den). Stabilizace po výprodeji je patrná. Navyšuji pozici drobně (0.057 ks * ~2 960 = ~169 CZK), aby se využilo potenciálního odrazu a snížila průměrná vstupní cena. Celá pozice po nákupu: ~0.152 ks, hodnota ~450 CZK, pod limitem 10 % portfolia. Limitní cena 2 960 je mírně pod včerejší závěrečnou cenou – snaží se zachytit ranní volatilitu po otevření US trhu."
+        }
+      ],
+      "trade_count": 1,
+      "blocked_reasons": [],
+      "spy_price": 23019.379399999998,
+      "realized_pl_cum": -88.44434377531022,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-12-09T15:05:40.434017+00:00",
-  "last_dividend_check": "2026-12-09T15:05:21.413447+00:00"
+  "last_cash_flow_check": "2026-12-10T15:05:38.137866+00:00",
+  "last_dividend_check": "2026-12-10T15:05:17.613444+00:00"
 }
