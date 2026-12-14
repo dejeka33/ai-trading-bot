@@ -161,6 +161,12 @@
         "qty": 0.012,
         "price": 6536.22123,
         "estimated": false
+      },
+      {
+        "date": "2026-12-14",
+        "qty": 0.025,
+        "price": 6128.7046,
+        "estimated": false
       }
     ],
     "WMT": [
