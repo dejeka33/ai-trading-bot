@@ -13941,8 +13941,191 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-15",
+      "portfolio_value": 10425.35,
+      "cash": 214.22,
+      "buying_power": 214.22,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20780.989999999998,
+          "current_price": 20560.59443,
+          "market_value": 411.2118886,
+          "unrealized_pl": 0.71,
+          "unrealized_plpc": 0.17082920496088014,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.0952,
+          "avg_entry_price": 2994.0576680307904,
+          "current_price": 2794.6596600000003,
+          "market_value": 266.05159963200003,
+          "unrealized_pl": -16.34,
+          "unrealized_plpc": -5.732643605861895,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.1035,
+          "avg_entry_price": 11344.35217401888,
+          "current_price": 9847.717920000001,
+          "market_value": 1019.2388047200001,
+          "unrealized_pl": -62.89,
+          "unrealized_plpc": -5.356258699665212,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 1014.49718171445,
+          "current_price": 1104.3081900000002,
+          "market_value": 242.94780180000004,
+          "unrealized_pl": 30.49,
+          "unrealized_plpc": 13.66104426792959,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3827.5888332826203,
+          "current_price": 3419.9550600000007,
+          "market_value": 615.5919108,
+          "unrealized_pl": -22.93,
+          "unrealized_plpc": -3.3281758944739503,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2488.83141177813,
+          "current_price": 3021.72861,
+          "market_value": 513.6938637000001,
+          "unrealized_pl": 110.47,
+          "unrealized_plpc": 26.10958405364638,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8717.622000000001,
+          "current_price": 8573.165070000001,
+          "market_value": 814.4506816500001,
+          "unrealized_pl": 36.05,
+          "unrealized_plpc": 4.3529495108932945,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 21081.66972964338,
+          "current_price": 23536.666559999998,
+          "market_value": 870.8566627199999,
+          "unrealized_pl": 146.96,
+          "unrealized_plpc": 18.840499556384433,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 2012.18265510159,
+          "current_price": 2136.9584400000003,
+          "market_value": 619.7179476,
+          "unrealized_pl": 83.06,
+          "unrealized_plpc": 14.233985785400183,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.089,
+          "avg_entry_price": 8751.46887646347,
+          "current_price": 9666.29097,
+          "market_value": 860.2998963299999,
+          "unrealized_pl": 132.81,
+          "unrealized_plpc": 17.05139116731069,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6204.9604214655,
+          "current_price": 5874.58182,
+          "market_value": 501.68928742800006,
+          "unrealized_pl": 15.51,
+          "unrealized_plpc": 2.9269473569930295,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0625,
+          "avg_entry_price": 6411.78816,
+          "current_price": 6105.530340000001,
+          "market_value": 381.5956462500001,
+          "unrealized_pl": -9.74,
+          "unrealized_plpc": -2.430523219282404,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7335.40790444754,
+          "current_price": 7551.2406900000005,
+          "market_value": 1423.4088700650002,
+          "unrealized_pl": 158.63,
+          "unrealized_plpc": 11.472279012980687,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2458.7146955430303,
+          "current_price": 2793.7468200000003,
+          "market_value": 642.5617686,
+          "unrealized_pl": 122.43,
+          "unrealized_plpc": 21.649699690289705,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5855.38815793077,
+          "current_price": 5831.221920000001,
+          "market_value": 1107.9321648000002,
+          "unrealized_pl": 90.1,
+          "unrealized_plpc": 8.098703510774087,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes 15. 12. 2026, okolo 16:00 CET. Poslední kompletní svíčka je z pátku 14. 12. Trh je v širším sestupném trendu – CSPX kleslo za poslední 2 týdny z ~23 400 na ~22 374, velké technologické tituly (AAPL, MSFT, GOOGL, NVDA) výrazně pod úrovněmi z 1. 12. Výjimkou je SPCX, který naopak silně rostl (z ~3 138 na ~3 354 za stejné období). Makro: Fed rate 4,14 %, 10Y výnos 4,88 %, výnosová křivka mírně kladná (0,14 %), prostředí zůstává restriktivní. Hotovost účtu je pouze 14,79 CZK – prakticky nulová kupní síla. Dnes nelze realizovat žádný nákup. Stávající portfolio je diverzifikované, řada pozic v plusu (DIS +26 %, COST +19 %, V +17 %, VZ +13 %, WMT +22 %). Negativní pozice: JPM -10 %, MSFT -5,5 %, NVDA -5,5 %. TSLA se stabilizoval po silném poklesu. Bez hotovosti a bez smysluplného důvodu k prodeji (žádná pozice neprorazila stop-loss 8 %) je dnes racionální volbou neobchodovat.",
+      "trades": [
+        {
+          "symbol": "JPM",
+          "side": "sell",
+          "qty": 0.03,
+          "status": "submitted",
+          "order_id": "59550991768",
+          "reasoning": "Automatický stop-loss: pozice klesla o 9.87 % (limit je 8 %) - appka ji prodala automaticky, bez čekání na rozhodnutí AI.",
+          "realized_pl": -45.59635800000005,
+          "realized_pl_pct": -18.551532033426202,
+          "sell_price": 6672.8604
+        }
+      ],
+      "trade_count": 1,
+      "blocked_reasons": [],
+      "spy_price": 22373.808979999998,
+      "realized_pl_cum": -134.04070177531025,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-12-14T15:05:38.643365+00:00",
-  "last_dividend_check": "2026-12-14T15:05:23.522832+00:00"
+  "last_cash_flow_check": "2026-12-15T15:05:43.068939+00:00",
+  "last_dividend_check": "2026-12-15T15:05:29.357178+00:00"
 }

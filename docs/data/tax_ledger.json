@@ -121,14 +121,7 @@
         "estimated": false
       }
     ],
-    "JPM": [
-      {
-        "date": "2026-09-04",
-        "qty": 0.03,
-        "price": 7535.5547799999995,
-        "estimated": false
-      }
-    ],
+    "JPM": [],
     "AMZN": [
       {
         "date": "2026-09-04",
@@ -633,11 +626,24 @@
       "gain": -9.240172830000006,
       "time_test_met": false,
       "estimated_buy_date": false
+    },
+    {
+      "symbol": "JPM",
+      "buy_date": "2026-09-04",
+      "sell_date": "2026-12-15",
+      "qty": 0.03,
+      "buy_price": 7535.5547799999995,
+      "sell_price": 6711.42789,
+      "cost_basis": 226.06664339999998,
+      "proceeds": 201.3428367,
+      "gain": -24.723806699999983,
+      "time_test_met": false,
+      "estimated_buy_date": false
     }
   ],
   "annual": {
     "2026": {
-      "gross_sale_proceeds": 5371.270216989999,
+      "gross_sale_proceeds": 5572.613053689999,
       "dividends_total": 0.0
     }
   }
