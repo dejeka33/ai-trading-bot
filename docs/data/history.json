@@ -14124,8 +14124,188 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-16",
+      "portfolio_value": 10225.39,
+      "cash": 214.22,
+      "buying_power": 214.22,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20780.989999999998,
+          "current_price": 20431.225449999998,
+          "market_value": 408.624509,
+          "unrealized_pl": -1.34,
+          "unrealized_plpc": -0.3224100487994076,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.0952,
+          "avg_entry_price": 3005.20945374494,
+          "current_price": 2782.8499399999996,
+          "market_value": 264.927314288,
+          "unrealized_pl": -17.08,
+          "unrealized_plpc": -5.9700252999772925,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.1035,
+          "avg_entry_price": 11386.60579720768,
+          "current_price": 9641.82258,
+          "market_value": 997.92863703,
+          "unrealized_pl": -82.71,
+          "unrealized_plpc": -7.0181619440850245,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 1018.2758180776999,
+          "current_price": 1084.37004,
+          "market_value": 238.5614088,
+          "unrealized_pl": 26.46,
+          "unrealized_plpc": 11.811409555004264,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3841.8452221713196,
+          "current_price": 3349.5443799999994,
+          "market_value": 602.9179883999999,
+          "unrealized_pl": -34.7,
+          "unrealized_plpc": -5.017843422354854,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2498.1014117781797,
+          "current_price": 2875.61924,
+          "market_value": 488.8552708,
+          "unrealized_pl": 86.38,
+          "unrealized_plpc": 20.34015291225263,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8750.091999999999,
+          "current_price": 8357.2541,
+          "market_value": 793.9391395,
+          "unrealized_pl": 16.73,
+          "unrealized_plpc": 2.0126104177864046,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 21160.19135126468,
+          "current_price": 22941.73336,
+          "market_value": 848.8441343199999,
+          "unrealized_pl": 126.23,
+          "unrealized_plpc": 16.12282972770811,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 2019.6773102737397,
+          "current_price": 2102.08362,
+          "market_value": 609.6042497999999,
+          "unrealized_pl": 73.85,
+          "unrealized_plpc": 12.608705911504153,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.089,
+          "avg_entry_price": 8784.064943879419,
+          "current_price": 9496.8276,
+          "market_value": 845.2176564,
+          "unrealized_pl": 118.99,
+          "unrealized_plpc": 15.220359829721044,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6228.071662683,
+          "current_price": 5825.45392,
+          "market_value": 497.493764768,
+          "unrealized_pl": 12.05,
+          "unrealized_plpc": 2.2655600355652847,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0625,
+          "avg_entry_price": 6435.669759999999,
+          "current_price": 5982.58908,
+          "market_value": 373.9118175,
+          "unrealized_pl": -16.87,
+          "unrealized_plpc": -4.1941244666973105,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7362.729655110439,
+          "current_price": 7448.34402,
+          "market_value": 1404.01284777,
+          "unrealized_pl": 141.32,
+          "unrealized_plpc": 10.1824765804256,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2467.8725216295798,
+          "current_price": 2743.90974,
+          "market_value": 631.0992402,
+          "unrealized_pl": 111.91,
+          "unrealized_plpc": 19.71597856561962,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5877.197368457219,
+          "current_price": 5642.43498,
+          "market_value": 1072.0626462,
+          "unrealized_pl": 55.85,
+          "unrealized_plpc": 5.001488804828323,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes 16. 12. 2026 pokračuje trh v sestupném trendu – CSPX i EQQQ jsou za posledních 10 dní o zhruba 6 % níže, velké technologie (MSFT, GOOGL, AAPL, NVDA) dál klesají. Výjimkou je SPCX, který naopak vzrostl přibližně z 2 936 na 3 419 CZK (+16 %) a TSLA se v posledních 2 dnech odrazila ze dna. Makro prostředí je napjaté – 10Y výnos 4,86 %, efektivní sazba Fedu 4,14 %, výnosová křivka téměř plochá (+0,17 %), což growth titulům nepřeje. Hotovost je nízká (214 CZK), prostor pro obchody je omezený – zaměřuji se na 1–2 menší selektivní nákupy.",
+      "trades": [
+        {
+          "symbol": "SPCX",
+          "side": "buy",
+          "qty": 0.06,
+          "status": "failed",
+          "error": "Trading 212 API chyba 400 na POST /equity/orders/market: {\"type\":\"/api-errors/insufficient-free-for-stocks-buy\",\"title\":\"Error while placing the order\",\"status\":400,\"detail\":\"Insufficient funds\",\"traceId\":\"88e27a410e3d4aec8c5fe5819a9d175a\"}",
+          "reasoning": "SPCX (space/obranný ETF) je jediný nástroj v univerzu s výrazným uptrendem za posledních 10 dní (+16 %), rostoucí objem potvrzuje sílu pohybu. Nákup malé frakce za ~205 CZK využívá zbývající hotovost (214 CZK) a diverzifikuje do sektoru odolného vůči makro tlakům na tech. Qty 0,06 × 3 418 CZK = ~205 CZK, pod limitem max_single_trade_pct (5 % z 10 211 = ~510 CZK)."
+        }
+      ],
+      "trade_count": 1,
+      "blocked_reasons": [],
+      "spy_price": 22020.53215,
+      "realized_pl_cum": -134.04070177531025,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-12-15T15:05:43.068939+00:00",
-  "last_dividend_check": "2026-12-15T15:05:29.357178+00:00"
+  "last_cash_flow_check": "2026-12-16T15:05:52.632644+00:00",
+  "last_dividend_check": "2026-12-16T15:05:38.399062+00:00"
 }
