@@ -273,6 +273,14 @@
         "price": 2546.20075,
         "estimated": false
       }
+    ],
+    "EQQQ": [
+      {
+        "date": "2026-12-18",
+        "qty": 0.006,
+        "price": 15207.347699999998,
+        "estimated": false
+      }
     ]
   },
   "realized": [
