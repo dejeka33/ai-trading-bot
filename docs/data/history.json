@@ -14872,8 +14872,198 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-22",
+      "portfolio_value": 10803.9,
+      "cash": 122.12,
+      "buying_power": 122.12,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20763.95,
+          "current_price": 21535.433100000002,
+          "market_value": 430.70866200000006,
+          "unrealized_pl": 16.5,
+          "unrealized_plpc": 3.973232453362679,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.0952,
+          "avg_entry_price": 3001.01113441726,
+          "current_price": 3099.88448,
+          "market_value": 295.109002496,
+          "unrealized_pl": 12.4,
+          "unrealized_plpc": 4.340273827928621,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.1035,
+          "avg_entry_price": 11370.698550830719,
+          "current_price": 10512.204179999999,
+          "market_value": 1088.0131326299997,
+          "unrealized_pl": 4.78,
+          "unrealized_plpc": 0.4061630397883777,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 1016.8532726232999,
+          "current_price": 1148.50354,
+          "market_value": 252.6707788,
+          "unrealized_pl": 39.97,
+          "unrealized_plpc": 17.867063328921738,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3836.4781110602794,
+          "current_price": 3629.4175799999994,
+          "market_value": 653.2951643999999,
+          "unrealized_pl": 14.12,
+          "unrealized_plpc": 2.0446993876570017,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2494.61152942522,
+          "current_price": 3008.8459599999996,
+          "market_value": 511.50381319999997,
+          "unrealized_pl": 107.81,
+          "unrealized_plpc": 25.421852785806493,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8737.868,
+          "current_price": 8894.78364,
+          "market_value": 845.0044458,
+          "unrealized_pl": 65.78,
+          "unrealized_plpc": 7.924370711843884,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 21130.63027018372,
+          "current_price": 23876.796159999998,
+          "market_value": 883.4414579199998,
+          "unrealized_pl": 158.71,
+          "unrealized_plpc": 20.29972321986099,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 2016.8557930324598,
+          "current_price": 2135.51664,
+          "market_value": 619.2998256,
+          "unrealized_pl": 82.07,
+          "unrealized_plpc": 14.03174193106256,
+          "price_reliable": true
+        },
+        {
+          "symbol": "EQQQ",
+          "qty": 0.006,
+          "avg_entry_price": 182.78125,
+          "current_price": 182.98596500000002,
+          "market_value": 1.09791579,
+          "unrealized_pl": -0.2,
+          "unrealized_plpc": -18.23673562432325,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.089,
+          "avg_entry_price": 8771.79348320518,
+          "current_price": 10021.785619999999,
+          "market_value": 891.9389201799999,
+          "unrealized_pl": 163.58,
+          "unrealized_plpc": 20.953269495103275,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6219.3709601069995,
+          "current_price": 5862.37746,
+          "market_value": 500.647035084,
+          "unrealized_pl": 14.0,
+          "unrealized_plpc": 2.6358682780145313,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0625,
+          "avg_entry_price": 6426.679039999999,
+          "current_price": 6591.37184,
+          "market_value": 411.96074,
+          "unrealized_pl": 20.2,
+          "unrealized_plpc": 5.02903596069425,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7352.443819566759,
+          "current_price": 7847.840659999999,
+          "market_value": 1479.3179644099998,
+          "unrealized_pl": 213.09,
+          "unrealized_plpc": 15.3751726109561,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2464.42486945582,
+          "current_price": 2805.72484,
+          "market_value": 645.3167132,
+          "unrealized_pl": 124.59,
+          "unrealized_plpc": 21.98061133401592,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5868.986842141379,
+          "current_price": 6188.103219999999,
+          "market_value": 1175.7396118,
+          "unrealized_pl": 156.73,
+          "unrealized_plpc": 14.05514714940358,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes 22. 12. 2026, předvánoční obchodní den. Poslední kompletní svíčky jsou z 21. 12. Trh se po výprodeji z 10.–16. 12. zotavuje – CSPX, NVDA, AMZN, GOOGL, BA i RKLB ukázaly silné odrazy. 10Y výnos na 4,98 % je mírně tlumivý faktor, ale výnosová křivka je stále kladná (T10Y2Y +0,16 %), Fed rate 4,14 %. Hotovost 122 CZK je nízká, umožňuje jen jeden menší obchod. Vybírám RKLB – po propadu 16. 12. silně odskočil a 21. 12. uzavřel na 1 398 CZK s výrazně vyšším objemem; momentum pozitivní a pozice v portfoliu chybí.",
+      "trades": [
+        {
+          "symbol": "RKLB",
+          "side": "buy",
+          "qty": 0.085,
+          "status": "failed",
+          "error": "Nástroj s ISIN US7731221062 nebyl v Trading 212 nabídce (metadata/instruments) nalezen.",
+          "reasoning": "RKLB se po výrazném propadu 16. 12. (na 1 230 CZK) silně odrazil zpět – 18. 12. +5,4 % a 21. 12. uzavřel na 1 398 CZK s objemem 28 M (výrazně nad průměrem). Momentum se otočilo pozitivně, instrument není v portfoliu a nabízí diverzifikaci do sektoru kosmického průmyslu. Qty 0,085 × 1 398 = ~118,8 CZK, v rámci limitu max_single_trade_pct 5 % (max ~540 CZK) a dostupné hotovosti 122 CZK."
+        }
+      ],
+      "trade_count": 1,
+      "blocked_reasons": [],
+      "spy_price": 23188.65295,
+      "realized_pl_cum": -134.04070177531025,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-12-21T15:05:37.255496+00:00",
-  "last_dividend_check": "2026-12-21T15:05:20.731842+00:00"
+  "last_cash_flow_check": "2026-12-22T15:05:27.206930+00:00",
+  "last_dividend_check": "2026-12-22T15:05:12.346837+00:00"
 }
