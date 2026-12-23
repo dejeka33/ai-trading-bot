@@ -15062,8 +15062,198 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-23",
+      "portfolio_value": 10886.97,
+      "cash": 122.12,
+      "buying_power": 122.12,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20749.75,
+          "current_price": 21734.34025,
+          "market_value": 434.68680500000005,
+          "unrealized_pl": 20.6,
+          "unrealized_plpc": 4.963915227894312,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.0952,
+          "avg_entry_price": 2998.91197475342,
+          "current_price": 3108.2308399999997,
+          "market_value": 295.903575968,
+          "unrealized_pl": 15.01,
+          "unrealized_plpc": 5.257509008408114,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.1035,
+          "avg_entry_price": 11362.74492764224,
+          "current_price": 10466.6782,
+          "market_value": 1083.3011936999999,
+          "unrealized_pl": 6.71,
+          "unrealized_plpc": 0.5705568354058661,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 1016.1419998961,
+          "current_price": 1164.38652,
+          "market_value": 256.1650344,
+          "unrealized_pl": 45.02,
+          "unrealized_plpc": 20.138559734494553,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3833.79455550476,
+          "current_price": 3625.96454,
+          "market_value": 652.6736172,
+          "unrealized_pl": 17.49,
+          "unrealized_plpc": 2.5344776633153114,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2492.86658824874,
+          "current_price": 3069.37224,
+          "market_value": 521.7932808,
+          "unrealized_pl": 121.27,
+          "unrealized_plpc": 28.6157688718355,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8731.756,
+          "current_price": 8831.64546,
+          "market_value": 839.0063187,
+          "unrealized_pl": 64.93,
+          "unrealized_plpc": 7.827448272839123,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 21115.84972964324,
+          "current_price": 24024.67232,
+          "market_value": 888.91287584,
+          "unrealized_pl": 169.61,
+          "unrealized_plpc": 21.709067419715456,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 2015.44503441182,
+          "current_price": 2139.96596,
+          "market_value": 620.5901283999999,
+          "unrealized_pl": 87.15,
+          "unrealized_plpc": 14.910713824900327,
+          "price_reliable": true
+        },
+        {
+          "symbol": "EQQQ",
+          "qty": 0.006,
+          "avg_entry_price": 182.65625,
+          "current_price": 185.36248500000002,
+          "market_value": 1.1121749100000002,
+          "unrealized_pl": 1.19,
+          "unrealized_plpc": 108.58283433133732,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.089,
+          "avg_entry_price": 8765.65775286806,
+          "current_price": 10094.0928,
+          "market_value": 898.3742592,
+          "unrealized_pl": 175.5,
+          "unrealized_plpc": 22.495860184757454,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6215.020608819,
+          "current_price": 5817.58958,
+          "market_value": 496.822150132,
+          "unrealized_pl": 13.23,
+          "unrealized_plpc": 2.492639084206083,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0625,
+          "avg_entry_price": 6422.18368,
+          "current_price": 6612.1336599999995,
+          "market_value": 413.25835374999997,
+          "unrealized_pl": 24.02,
+          "unrealized_plpc": 5.984257367114109,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7347.30090179492,
+          "current_price": 7814.92162,
+          "market_value": 1473.1127253700001,
+          "unrealized_pl": 215.92,
+          "unrealized_plpc": 15.590271941926312,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2462.70104336894,
+          "current_price": 2809.01962,
+          "market_value": 646.0745126,
+          "unrealized_pl": 129.3,
+          "unrealized_plpc": 22.827533799004378,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5864.88157898346,
+          "current_price": 6220.8047,
+          "market_value": 1181.952893,
+          "unrealized_pl": 170.16,
+          "unrealized_plpc": 15.270196598302817,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes 23. 12. 2026 (předvánoční středa) – americký trh je otevřen, ale likvidita bývá nižší. Poslední kompletní svíčky jsou ze 22. 12. Portfolio je celkově v zisku (+cca 10 896 CZK), většina pozic v plusu. Hotovost je velmi nízká (122 CZK), takže prostor pro nákupy je omezený. Makro: 10Y výnos na 5,02 %, spread 10Y-2Y pouze +0,17 % – výnosová křivka je téměř plochá, ale normální, podmínky neutrální. Bez relevantních zpráv. NVDA po silném výprodeji 22. 12. (z ~3233 na ~3084 CZK) – technický pullback po výrazném rallye od 17. 12. RKLB silně klesá (z 1397 na 1285 CZK, -8 %) – risk-off. JPM ve stabilním mírném uptrendu. Volná hotovost 122 CZK umožňuje pouze velmi malý nákup (max 5 % portfolia = ~545 CZK, ale hotovost je jen 122 CZK).",
+      "trades": [
+        {
+          "symbol": "NVDA",
+          "side": "buy",
+          "qty": 0.038,
+          "status": "failed",
+          "error": "Trading 212 API chyba 400 na POST /equity/orders/market: {\"type\":\"/api-errors/insufficient-free-for-stocks-buy\",\"title\":\"Error while placing the order\",\"status\":400,\"detail\":\"Insufficient funds\",\"traceId\":\"689f86a2a4b02ea45ebb08f40c06f128\"}",
+          "reasoning": "NVDA klesla 22. 12. z ~3233 na ~3084 CZK (~-4,6 %) po silném rallye (+12 % od 16. do 21. 12.). Pullback na úroveň ~3080 je technická příležitost pro drobný přikup. Hotovost pokryje ~117 CZK. Limit pod včerejší close chrání před further slippage. Pozice zůstane malá, mantinely splněny."
+        }
+      ],
+      "trade_count": 1,
+      "blocked_reasons": [],
+      "spy_price": 23051.80325,
+      "realized_pl_cum": -134.04070177531025,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-12-22T15:05:27.206930+00:00",
-  "last_dividend_check": "2026-12-22T15:05:12.346837+00:00"
+  "last_cash_flow_check": "2026-12-23T15:05:28.711691+00:00",
+  "last_dividend_check": "2026-12-23T15:05:12.205534+00:00"
 }
