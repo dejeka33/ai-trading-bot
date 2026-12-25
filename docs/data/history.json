@@ -15442,8 +15442,189 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "portfolio_value": 10937.76,
+      "cash": 122.12,
+      "buying_power": 122.12,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20772.47,
+          "current_price": 21729.1739,
+          "market_value": 434.583478,
+          "unrealized_pl": 19.09,
+          "unrealized_plpc": 4.59502408716922,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.0952,
+          "avg_entry_price": 3004.5534663499902,
+          "current_price": 3248.04883,
+          "market_value": 309.214248616,
+          "unrealized_pl": 25.58,
+          "unrealized_plpc": 8.94300873660329,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.1035,
+          "avg_entry_price": 11384.12028996128,
+          "current_price": 10686.29363,
+          "market_value": 1106.031390705,
+          "unrealized_pl": 19.56,
+          "unrealized_plpc": 1.6600800275540621,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 1018.0535453504499,
+          "current_price": 1174.59229,
+          "market_value": 258.4103038,
+          "unrealized_pl": 44.95,
+          "unrealized_plpc": 20.069492685460695,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3841.0066110602197,
+          "current_price": 3667.8241599999997,
+          "market_value": 660.2083488,
+          "unrealized_pl": 19.11,
+          "unrealized_plpc": 2.764032385702191,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2497.5561176605297,
+          "current_price": 3120.71927,
+          "market_value": 530.5222759000001,
+          "unrealized_pl": 125.25,
+          "unrealized_plpc": 29.499425485281318,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8748.182,
+          "current_price": 9012.00152,
+          "market_value": 856.1401443999999,
+          "unrealized_pl": 74.42,
+          "unrealized_plpc": 8.954642473746334,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 21155.57243234578,
+          "current_price": 24087.500809999998,
+          "market_value": 891.2375299699999,
+          "unrealized_pl": 163.92,
+          "unrealized_plpc": 20.9413868825247,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 2019.23644820479,
+          "current_price": 2154.2970699999996,
+          "market_value": 624.7461502999998,
+          "unrealized_pl": 85.7,
+          "unrealized_plpc": 14.635098412671836,
+          "price_reliable": true
+        },
+        {
+          "symbol": "EQQQ",
+          "qty": 0.006,
+          "avg_entry_price": 182.85625000000002,
+          "current_price": 185.25239830000004,
+          "market_value": 1.1115143898000002,
+          "unrealized_pl": 0.77,
+          "unrealized_plpc": 70.18263435531098,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.089,
+          "avg_entry_price": 8782.14752814907,
+          "current_price": 10246.136410000001,
+          "market_value": 911.9061404900001,
+          "unrealized_pl": 180.87,
+          "unrealized_plpc": 23.14066331153462,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6226.7121779055,
+          "current_price": 5902.96176,
+          "market_value": 504.112934304,
+          "unrealized_pl": 16.01,
+          "unrealized_plpc": 3.0107498249321094,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0625,
+          "avg_entry_price": 6434.2649599999995,
+          "current_price": 6707.93191,
+          "market_value": 419.245744375,
+          "unrealized_pl": 26.26,
+          "unrealized_plpc": 6.530038825134116,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7361.12249330674,
+          "current_price": 7916.1886700000005,
+          "market_value": 1492.201564295,
+          "unrealized_pl": 221.63,
+          "unrealized_plpc": 15.972509209551164,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2467.33382597743,
+          "current_price": 2855.98371,
+          "market_value": 656.8762533,
+          "unrealized_pl": 134.22,
+          "unrealized_plpc": 23.65165229152265,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5875.91447372037,
+          "current_price": 6279.683209999999,
+          "market_value": 1193.1398098999998,
+          "unrealized_pl": 170.64,
+          "unrealized_plpc": 15.28451898295337,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes je Štědrý den (25. 12. 2026) – americké trhy jsou zavřeny. Poslední kompletní data jsou z 24. 12. (Christmas Eve, zkrácená seance). Trh v prosinci celkově rostl: CSPX se za 2 týdny přesunul z ~21 800 na ~23 400 CZK (+7 %), tech akcie (AAPL, AMZN, NVDA, V) pokračují v uptrendu, DIS a COST jsou na víceměsíčních maximech. Makro kontext ukazuje 10Y výnos 5,02 % a téměř plochou výnosovou křivku (spread 0,19 %), což naznačuje opatrnost trhu ohledně dalšího růstu, ale zatím nedochází k inverzi. Hotovost na účtu je pouze 122 CZK – prostor pro nové pozice je velmi omezený. Dnes se trhy neobchodují, proto se žádné obchody neprovádějí.",
+      "trades": [],
+      "trade_count": 0,
+      "blocked_reasons": [],
+      "spy_price": 23402.08916,
+      "realized_pl_cum": -134.04070177531025,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-12-24T15:05:27.887269+00:00",
-  "last_dividend_check": "2026-12-24T15:05:09.877056+00:00"
+  "last_cash_flow_check": "2026-12-25T15:05:13.151703+00:00",
+  "last_dividend_check": "2026-12-25T15:05:03.145813+00:00"
 }
