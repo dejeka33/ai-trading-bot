@@ -15623,8 +15623,189 @@
       "dividend_net": 0.0,
       "dividend_items": [],
       "dividends_cum": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "portfolio_value": 10978.04,
+      "cash": 122.12,
+      "buying_power": 122.12,
+      "currency": "CZK",
+      "positions": [
+        {
+          "symbol": "CSPX",
+          "qty": 0.02,
+          "avg_entry_price": 20838.5,
+          "current_price": 21979.9215,
+          "market_value": 439.59843,
+          "unrealized_pl": 23.83,
+          "unrealized_plpc": 5.717781990066463,
+          "price_reliable": true
+        },
+        {
+          "symbol": "NVDA",
+          "qty": 0.0952,
+          "avg_entry_price": 3012.6877100473703,
+          "current_price": 3207.70147,
+          "market_value": 305.373179944,
+          "unrealized_pl": 23.61,
+          "unrealized_plpc": 8.231991681499997,
+          "price_reliable": true
+        },
+        {
+          "symbol": "MSFT",
+          "qty": 0.1035,
+          "avg_entry_price": 11414.94057981664,
+          "current_price": 10642.89124,
+          "market_value": 1101.53924334,
+          "unrealized_pl": 21.78,
+          "unrealized_plpc": 1.8435030926115945,
+          "price_reliable": true
+        },
+        {
+          "symbol": "VZ",
+          "qty": 0.22,
+          "avg_entry_price": 1020.80972716835,
+          "current_price": 1182.82413,
+          "market_value": 260.2213086,
+          "unrealized_pl": 48.33,
+          "unrealized_plpc": 21.520349222298176,
+          "price_reliable": true
+        },
+        {
+          "symbol": "XOM",
+          "qty": 0.18,
+          "avg_entry_price": 3851.40538883786,
+          "current_price": 3700.25782,
+          "market_value": 666.0464076,
+          "unrealized_pl": 28.96,
+          "unrealized_plpc": 4.177407274632189,
+          "price_reliable": true
+        },
+        {
+          "symbol": "DIS",
+          "qty": 0.17,
+          "avg_entry_price": 2504.31776471939,
+          "current_price": 3104.5976,
+          "market_value": 527.781592,
+          "unrealized_pl": 125.72,
+          "unrealized_plpc": 29.530174731942232,
+          "price_reliable": true
+        },
+        {
+          "symbol": "TSLA",
+          "qty": 0.095,
+          "avg_entry_price": 8771.866,
+          "current_price": 8755.10301,
+          "market_value": 831.7347859500001,
+          "unrealized_pl": 55.19,
+          "unrealized_plpc": 6.622848187843415,
+          "price_reliable": true
+        },
+        {
+          "symbol": "COST",
+          "qty": 0.037,
+          "avg_entry_price": 21212.84702694014,
+          "current_price": 24187.15753,
+          "market_value": 894.92482861,
+          "unrealized_pl": 173.01,
+          "unrealized_plpc": 22.042990929070168,
+          "price_reliable": true
+        },
+        {
+          "symbol": "KO",
+          "qty": 0.29,
+          "avg_entry_price": 2024.7031378597699,
+          "current_price": 2171.84054,
+          "market_value": 629.8337566,
+          "unrealized_pl": 94.58,
+          "unrealized_plpc": 16.107938242207187,
+          "price_reliable": true
+        },
+        {
+          "symbol": "EQQQ",
+          "qty": 0.006,
+          "avg_entry_price": 183.4375,
+          "current_price": 186.287385,
+          "market_value": 1.11772431,
+          "unrealized_pl": 1.43,
+          "unrealized_plpc": 129.92617830777965,
+          "price_reliable": true
+        },
+        {
+          "symbol": "V",
+          "qty": 0.089,
+          "avg_entry_price": 8805.92348320541,
+          "current_price": 10272.03879,
+          "market_value": 914.21145231,
+          "unrealized_pl": 188.71,
+          "unrealized_plpc": 24.078531714425825,
+          "price_reliable": true
+        },
+        {
+          "symbol": "JNJ",
+          "qty": 0.0854,
+          "avg_entry_price": 6243.5697891465,
+          "current_price": 5939.15032,
+          "market_value": 507.203437328,
+          "unrealized_pl": 22.16,
+          "unrealized_plpc": 4.15603230652822,
+          "price_reliable": true
+        },
+        {
+          "symbol": "GOOGL",
+          "qty": 0.0625,
+          "avg_entry_price": 6451.68448,
+          "current_price": 6614.492150000001,
+          "market_value": 413.40575937500006,
+          "unrealized_pl": 22.95,
+          "unrealized_plpc": 5.691536855813506,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AAPL",
+          "qty": 0.1885,
+          "avg_entry_price": 7381.05129967262,
+          "current_price": 7883.197900000001,
+          "market_value": 1485.9828041500002,
+          "unrealized_pl": 224.46,
+          "unrealized_plpc": 16.132786271544358,
+          "price_reliable": true
+        },
+        {
+          "symbol": "WMT",
+          "qty": 0.23,
+          "avg_entry_price": 2474.0136520640904,
+          "current_price": 2856.13794,
+          "market_value": 656.9117262000001,
+          "unrealized_pl": 138.24,
+          "unrealized_plpc": 24.294266838803168,
+          "price_reliable": true
+        },
+        {
+          "symbol": "AMZN",
+          "qty": 0.19,
+          "avg_entry_price": 5891.8223684573095,
+          "current_price": 6266.832330000001,
+          "market_value": 1190.6981427000003,
+          "unrealized_pl": 175.44,
+          "unrealized_plpc": 15.672034275778795,
+          "price_reliable": true
+        }
+      ],
+      "market_summary": "Dnes 28. 12. 2026, závěr roku – americký trh je v krátké post-vánoční sezoně s nižšími objemy. Poslední kompletní data jsou z 24. 12. Broad market (CSPX) je v silném uptrendu od minima 16. 12. (~21 900 CZK) a 24. 12. uzavřel na ~23 476 CZK. Technologické akcie (AAPL, AMZN, MSFT, GOOGL, V) rovněž výrazně posílily v posledních týdnech. Makro prostředí: 10Y výnos 5,02 %, efektivní sazba Fedu 4,14 %, výnosová křivka mírně kladná (0,19 %) – prostředí vyšších sazeb, ale bez inverze. Hotovost je minimální (122 CZK), takže lze provést jen jeden menší přikup. MSFT zůstává jednou z mála pozic s mírnou papírovou ztrátou na entry, ale v posledních dnech systematicky roste (10 715 CZK dne 24. 12. vs entry ~11 415 CZK – stále pod entry, ale momentum je pozitivní a valuace relativně atraktivní v rámci big-tech).",
+      "trades": [],
+      "trade_count": 0,
+      "blocked_reasons": [],
+      "spy_price": 23476.478000000003,
+      "realized_pl_cum": -134.04070177531025,
+      "cash_flow_net": 0.0,
+      "cash_flow_items": [],
+      "net_deposits_cum": 0.0,
+      "dividend_net": 0.0,
+      "dividend_items": [],
+      "dividends_cum": 0.0
     }
   ],
-  "last_cash_flow_check": "2026-12-25T15:05:13.151703+00:00",
-  "last_dividend_check": "2026-12-25T15:05:03.145813+00:00"
+  "last_cash_flow_check": "2026-12-28T15:05:30.213114+00:00",
+  "last_dividend_check": "2026-12-28T15:05:13.443351+00:00"
 }
