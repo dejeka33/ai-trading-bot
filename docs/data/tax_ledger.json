@@ -224,6 +224,12 @@
         "qty": 0.05,
         "price": 3846.07328,
         "estimated": false
+      },
+      {
+        "date": "2026-12-29",
+        "qty": 0.012,
+        "price": 3715.428,
+        "estimated": false
       }
     ],
     "V": [
